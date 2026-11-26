@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "topic": "Liên Quân",
+    "question": "Tướng Valhein trong Liên Quân Mobile thuộc vai trò chính nào?",
+    "options": [
+      "Xạ Thủ",
+      "Đỡ Đòn",
+      "Pháp Sư",
+      "Sát Thủ"
+    ],
+    "correct": 0,
+    "explanation": "Valhein là tướng Xạ Thủ biểu tượng của Liên Quân Mobile, chuyên gây sát thương tầm xa bằng phi tiêu.",
+    "difficulty": "de"
+  },
+  {
+    "id": 2,
+    "topic": "Liên Quân",
+    "question": "Tướng Triệu Vân trong Liên Quân Mobile sử dụng loại vũ khí nào?",
+    "options": [
+      "Trượng phép",
+      "Thương dài",
+      "Súng ngắn",
+      "Cung tên"
+    ],
+    "correct": 1,
+    "explanation": "Triệu Vân là Đấu Sĩ quen thuộc sử dụng cây thương dài, mạnh trong các pha lao vào giao tranh.",
+    "difficulty": "de"
+  },
+  {
+    "id": 3,
+    "topic": "Liên Quân",
+    "question": "Đường nào trên bản đồ Bình Nguyên Vô Tận thường dành cho Xạ Thủ?",
+    "options": [
+      "Khu vực Rừng",
+      "Đường Giữa",
+      "Đường Rồng",
+      "Đường Tà Thần"
+    ],
+    "correct": 2,
+    "explanation": "Xạ Thủ thường đi Đường Rồng để dễ farm vàng và phối hợp cùng đồng đội ăn Rồng.",
+    "difficulty": "de"
+  },
+  {
+    "id": 4,
+    "topic": "Liên Quân",
+    "question": "Phép bổ trợ nào giúp tướng dịch chuyển tức thời một đoạn ngắn theo hướng chỉ định?",
+    "options": [
+      "Bộc Phá",
+      "Thanh Tẩy",
+      "Cấp Cứu",
+      "Tốc Biến"
+    ],
+    "correct": 3,
+    "explanation": "Tốc Biến cho phép vượt địa hình mỏng, truy đuổi hoặc né chiêu thức nguy hiểm ngay lập tức.",
+    "difficulty": "de"
+  },
+  {
+    "id": 5,
+    "topic": "Liên Quân",
+    "question": "Bên cạnh Rồng, mục tiêu quái lớn nằm ở bờ sông đối diện trên bản đồ Liên Quân là gì?",
+    "options": [
+      "Bùa Đỏ",
+      "Tà Thần Caesar",
+      "Chim Trinh Thám",
+      "Bùa Xanh"
+    ],
+    "correct": 1,
+    "explanation": "Tà Thần Caesar là mục tiêu lớn cực kỳ quan trọng giúp đội kiểm soát thế trận và đẩy trụ.",
+    "difficulty": "de"
+  },
+  {
+    "id": 6,
+    "topic": "Liên Quân",
+    "question": "Tướng Nakroth trong Liên Quân Mobile nổi tiếng nhất ở vị trí nào?",
+    "options": [
+      "Xạ Thủ",
+      "Trợ Thủ",
+      "Đi Rừng",
+      "Đường Giữa"
+    ],
+    "correct": 2,
+    "explanation": "Nakroth là Sát Thủ Đi Rừng cực kỳ cơ động nhờ bộ chiêu thức lướt liên tục.",
+    "difficulty": "de"
+  },
+  {
+    "id": 7,
+    "topic": "Liên Quân",
+    "question": "Trong Liên Quân Mobile, tướng Alice thuộc nhóm vai trò chính nào?",
+    "options": [
+      "Sát Thủ",
+      "Xạ Thủ",
+      "Đấu Sĩ",
+      "Trợ Thủ"
+    ],
+    "correct": 3,
+    "explanation": "Alice là Trợ Thủ chuyên tạo lá chắn tăng tốc, làm choáng và làm chậm câm lặng đối thủ.",
+    "difficulty": "de"
+  },
+  {
+    "id": 8,
+    "topic": "Liên Quân",
+    "question": "Mục tiêu cuối cùng để giành chiến thắng một trận đấu 5v5 Liên Quân Mobile là gì?",
+    "options": [
+      "Phá hủy Nhà Chính đối phương",
+      "Đạt cấp độ 15 trước",
+      "Hạ gục 3 con Rồng",
+      "Ăn đủ 50 mạng hạ gục"
+    ],
+    "correct": 0,
+    "explanation": "Dù chênh lệch mạng hạ gục thế nào, đội phá hủy Nhà Chính đối phương trước sẽ chiến thắng.",
+    "difficulty": "de"
+  },
+  {
+    "id": 9,
+    "topic": "Liên Quân",
+    "question": "Trang bị \"Giáp Hộ Mệnh\" nổi tiếng với công dụng đặc biệt nào?",
+    "options": [
+      "Đóng băng mục tiêu",
+      "Tăng tốc chạy vĩnh viễn",
+      "Hồi sinh tướng sau khi bị hạ gục",
+      "Tàng hình trong 5 giây"
+    ],
+    "correct": 2,
+    "explanation": "Giáp Hộ Mệnh giúp tướng sống lại tại chỗ sau một khoảng ngắn khi bị hạ gục.",
+    "difficulty": "de"
+  },
+  {
+    "id": 10,
+    "topic": "Liên Quân",
+    "question": "Tướng Violet trong Liên Quân Mobile sử dụng loại vũ khí nào?",
+    "options": [
+      "Kiếm lớn",
+      "Rìu chiến",
+      "Quạt giấy",
+      "Súng"
+    ],
+    "correct": 3,
+    "explanation": "Violet là Xạ Thủ sử dụng súng với chiêu Đạn Xuyên Thấu có tầm bắn và sát thương bùng nổ.",
+    "difficulty": "de"
+  },
+  {
+    "id": 11,
+    "topic": "Liên Quân",
+    "question": "Tên phiên bản quốc tế (toàn cầu) của Liên Quân Mobile là gì?",
+    "options": [
+      "Arena of Valor",
+      "Heroes of Glory",
+      "Battle of Legends",
+      "League of Mobile"
+    ],
+    "correct": 0,
+    "explanation": "Liên Quân Mobile được phát hành trên thị trường quốc tế dưới tên gọi Arena of Valor (AoV).",
+    "difficulty": "kho"
+  },
+  {
+    "id": 12,
+    "topic": "Liên Quân",
+    "question": "Tướng Murad cần làm gì để mở khóa chiêu cuối \"Ảo Ảnh Trảm\"?",
+    "options": [
+      "Còn dưới 30% máu",
+      "Tích đủ 4 đòn đánh thường lên mục tiêu",
+      "Đứng yên trong bụi cỏ 3 giây",
+      "Hạ gục một quái rừng lớn"
+    ],
+    "correct": 1,
+    "explanation": "Nội tại của Murad yêu cầu đánh thường đủ 4 lần lên mục tiêu để mở phong ấn chiêu cuối Ảo Ảnh Trảm.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 13,
+    "topic": "Liên Quân",
+    "question": "Chiêu 2 \"Viễn Trình Kích\" của Xạ Thủ Elsu nổi tiếng với đặc điểm nào?",
+    "options": [
+      "Hồi máu cho toàn đội",
+      "Dịch chuyển ra sau lưng địch",
+      "Triệu hồi thú trợ chiến",
+      "Tầm ngắm bắn cực xa, gây sát thương lớn"
+    ],
+    "correct": 3,
+    "explanation": "Viễn Trình Kích cho phép Elsu ngắm bắn từ khoảng cách rất xa với lượng sát thương xuyên giáp cao.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 14,
+    "topic": "Liên Quân",
+    "question": "Trang bị kích hoạt nào trong Liên Quân giúp tướng bất tử ngắn bằng cách hóa cầu băng?",
+    "options": [
+      "Quả Cầu Băng Sương",
+      "Huân Chương Troy",
+      "Nanh Fenrir",
+      "Liềm Đoạt Mệnh"
+    ],
+    "correct": 0,
+    "explanation": "Quả Cầu Băng Sương giúp tướng rơi vào trạng thái bất động nhưng miễn nhiễm sát thương và không thể bị chọn làm mục tiêu.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 15,
+    "topic": "Liên Quân",
+    "question": "Tướng Trợ Thủ Rouie nổi tiếng với cơ chế độc đáo nào dành cho đồng đội?",
+    "options": [
+      "Xây thêm trụ phòng thủ mới",
+      "Tạo cổng dịch chuyển về Tế Đàn và triệu hồi đồng đội",
+      "Sao chép chiêu cuối của địch",
+      "Biến đồng đội thành khổng lồ"
+    ],
+    "correct": 1,
+    "explanation": "Rouie có thể mở vòng đưa đồng đội về Tế Đàn hồi máu nhanh rồi triệu hồi ngay lại giao tranh bằng chiêu cuối.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 16,
+    "topic": "Free Fire",
+    "question": "Dòng chữ biểu tượng xuất hiện khi bạn giành hạng 1 trong một trận Free Fire là gì?",
+    "options": [
+      "VICTORY",
+      "CHAMPION",
+      "BOOYAH!",
+      "WINNER"
+    ],
+    "correct": 2,
+    "explanation": "BOOYAH! là khẩu hiệu chiến thắng đặc trưng quen thuộc của cộng đồng Free Fire toàn cầu.",
+    "difficulty": "de"
+  },
+  {
+    "id": 17,
+    "topic": "Free Fire",
+    "question": "Bản đồ kinh điển đầu tiên và quen thuộc nhất trong Free Fire tên là gì?",
+    "options": [
+      "Đảo Quân Sự (Bermuda)",
+      "Đảo Rừng Rậm",
+      "Đảo Dung Nham",
+      "Đảo Tuyết"
+    ],
+    "correct": 0,
+    "explanation": "Đảo Quân Sự (Bermuda) là bản đồ biểu tượng gắn liền với Free Fire từ những ngày đầu ra mắt.",
+    "difficulty": "de"
+  },
+  {
+    "id": 18,
+    "topic": "Free Fire",
+    "question": "Chế độ đấu 4v4 chia hiệp ngắn và mua súng đầu mỗi hiệp trong Free Fire gọi là gì?",
+    "options": [
+      "Sinh Tồn Đêm",
+      "Tử Chiến (Clash Squad)",
+      "Đua Xe Tử Thần",
+      "Đấu Trường Bắn Tỉa"
+    ],
+    "correct": 1,
+    "explanation": "Tử Chiến (Clash Squad) là chế độ 4v4 nhịp độ nhanh, mua trang bị đầu mỗi hiệp và thắng trước 4 hiệp.",
+    "difficulty": "de"
+  },
+  {
+    "id": 19,
+    "topic": "Free Fire",
+    "question": "Vật phẩm nào giúp tạo bức tường chắn đạn tức thời khi giao tranh trong Free Fire?",
+    "options": [
+      "Bom Khói",
+      "Mìn Gài",
+      "Bom Keo (Gloo Wall)",
+      "Lựu Đạn Choáng"
+    ],
+    "correct": 2,
+    "explanation": "Bom Keo (Gloo Wall) là vật phẩm đặc trưng giúp người chơi dựng lá chắn che đạn ngay giữa địa hình trống.",
+    "difficulty": "de"
+  },
+  {
+    "id": 20,
+    "topic": "Free Fire",
+    "question": "Nhân vật Kelly trong Free Fire nổi tiếng với kỹ năng hỗ trợ khả năng nào?",
+    "options": [
+      "Bơi nhanh dưới nước",
+      "Nhảy cao gấp đôi",
+      "Lái xe nhanh hơn",
+      "Tăng tốc độ chạy nhanh"
+    ],
+    "correct": 3,
+    "explanation": "Kelly là vận động viên điền kinh với kỹ năng bị động giúp tăng tốc độ chạy nước rút.",
+    "difficulty": "de"
+  },
+  {
+    "id": 21,
+    "topic": "Free Fire",
+    "question": "Khẩu súng bắn tỉa hạng nặng quen thuộc bậc nhất trong Free Fire là khẩu nào?",
+    "options": [
+      "USP",
+      "AWM",
+      "MP40",
+      "M1014"
+    ],
+    "correct": 1,
+    "explanation": "AWM là khẩu súng bắn tỉa có sát thương cực cao, thường xuất hiện trong hòm thính.",
+    "difficulty": "de"
+  },
+  {
+    "id": 22,
+    "topic": "Free Fire",
+    "question": "Ăn \"Nấm\" rải rác trên bản đồ Free Fire có tác dụng chính là gì?",
+    "options": [
+      "Tăng sát thương súng",
+      "Tăng dung lượng balo",
+      "Hồi thanh EP (điểm năng lượng)",
+      "Sửa giáp lập tức"
+    ],
+    "correct": 2,
+    "explanation": "Nấm giúp nạp thanh EP, sau đó EP sẽ tự động chuyển hóa dần thành máu (HP) khi bị mất máu.",
+    "difficulty": "de"
+  },
+  {
+    "id": 23,
+    "topic": "Free Fire",
+    "question": "Đơn vị tiền tệ nạp cao cấp trong Free Fire là gì?",
+    "options": [
+      "Xu Bạc",
+      "Pha Lê",
+      "Ngọc Lục Bảo",
+      "Kim Cương"
+    ],
+    "correct": 3,
+    "explanation": "Kim Cương là đơn vị tiền tệ cao cấp dùng để mua trang phục, nhân vật và vật phẩm sự kiện trong Free Fire.",
+    "difficulty": "de"
+  },
+  {
+    "id": 24,
+    "topic": "Free Fire",
+    "question": "Trong chế độ Sinh Tồn, vòng tròn thu hẹp dần ép người chơi tiến vào giữa gọi là gì?",
+    "options": [
+      "Vòng Bo (Vùng An Toàn)",
+      "Vòng Cấm Địa",
+      "Vòng Xoáy",
+      "Vòng Bão Tuyết"
+    ],
+    "correct": 0,
+    "explanation": "Người chơi cần di chuyển vào trong Vòng Bo (Vùng An Toàn) để tránh bị trừ máu liên tục.",
+    "difficulty": "de"
+  },
+  {
+    "id": 25,
+    "topic": "Free Fire",
+    "question": "Nhân vật DJ Alok trong Free Fire được lấy cảm hứng từ nghệ sĩ nổi tiếng nước nào?",
+    "options": [
+      "Mỹ",
+      "Hàn Quốc",
+      "Brazil",
+      "Pháp"
+    ],
+    "correct": 2,
+    "explanation": "DJ Alok là nhà sản xuất âm nhạc và DJ nổi tiếng người Brazil hợp tác cùng Free Fire.",
+    "difficulty": "de"
+  },
+  {
+    "id": 26,
+    "topic": "Free Fire",
+    "question": "Công ty nào là nhà phát hành chính thức của tựa game Free Fire?",
+    "options": [
+      "Valve",
+      "Blizzard",
+      "Supercell",
+      "Garena"
+    ],
+    "correct": 3,
+    "explanation": "Free Fire do Garena phát hành toàn cầu và trở thành một trong những game bắn súng sinh tồn mobile phổ biến nhất.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 27,
+    "topic": "Free Fire",
+    "question": "Kỹ năng chủ động \"Giai Điệu Sinh Mệnh\" của DJ Alok tạo ra vùng hào quang có tác dụng gì?",
+    "options": [
+      "Tăng tốc độ di chuyển và hồi HP",
+      "Tự động nạp đạn cho đồng đội",
+      "Gây sát thương lửa lên địch",
+      "Làm mù kẻ địch xung quanh"
+    ],
+    "correct": 0,
+    "explanation": "Vùng hào quang của Alok giúp tăng tốc độ chạy và hồi dần điểm máu (HP) cho người dùng và đồng đội trong phạm vi.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 28,
+    "topic": "Free Fire",
+    "question": "Khẩu MP40 nổi tiếng trong giao tranh tầm gần thuộc dòng súng nào?",
+    "options": [
+      "Súng trường tấn công (AR)",
+      "Súng tiểu liên (SMG)",
+      "Súng shotgun",
+      "Súng bắn tỉa (SR)"
+    ],
+    "correct": 1,
+    "explanation": "MP40 thuộc dòng súng tiểu liên (SMG) có tốc độ xả đạn rất cao ở cự ly gần.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 29,
+    "topic": "Free Fire",
+    "question": "Bản đồ mang bối cảnh sa mạc đầy cát và các khu di tích cổ trong Free Fire tên là gì?",
+    "options": [
+      "Đảo Mặt Trời",
+      "Đảo Băng Giá",
+      "Đảo Thiên Đường",
+      "Đảo Sa Mạc (Kalahari)"
+    ],
+    "correct": 3,
+    "explanation": "Đảo Sa Mạc (Kalahari) là bản đồ địa hình sa mạc nhiều độ cao chênh lệch đặc trưng trong Free Fire.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 30,
+    "topic": "Free Fire",
+    "question": "Nhân vật Chrono trong Free Fire là màn hợp tác với siêu sao bóng đá nào?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Kylian Mbappé",
+      "Lionel Messi",
+      "Neymar Jr."
+    ],
+    "correct": 0,
+    "explanation": "Nhân vật Chrono được thiết kế dựa trên siêu sao bóng đá người Bồ Đào Nha Cristiano Ronaldo.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 31,
+    "topic": "Roblox",
+    "question": "Đơn vị tiền tệ chính thức dùng để mua vật phẩm và trang phục trên Roblox là gì?",
+    "options": [
+      "V-Bucks",
+      "Robux",
+      "Minecoins",
+      "Diamonds"
+    ],
+    "correct": 1,
+    "explanation": "Robux là đơn vị tiền tệ chính của hệ sinh thái Roblox dùng để mua phụ kiện, Game Pass và vật phẩm.",
+    "difficulty": "de"
+  },
+  {
+    "id": 32,
+    "topic": "Roblox",
+    "question": "Công cụ miễn phí giúp người dùng tự xây dựng và lập trình game trên Roblox gọi là gì?",
+    "options": [
+      "Roblox Craft",
+      "Roblox Builder",
+      "Roblox Studio",
+      "Roblox Maker"
+    ],
+    "correct": 2,
+    "explanation": "Roblox Studio là phần mềm chính thức cho phép cộng đồng thiết kế bản đồ và viết mã tạo trò chơi.",
+    "difficulty": "de"
+  },
+  {
+    "id": 33,
+    "topic": "Roblox",
+    "question": "Tựa game cực hot trên Roblox lấy cảm hứng từ hải tặc và trái ác quỷ có tên là gì?",
+    "options": [
+      "Blox Fruits",
+      "Work at a Pizza Place",
+      "Tower Defense",
+      "Natural Disaster"
+    ],
+    "correct": 0,
+    "explanation": "Blox Fruits là một trong những trò chơi có lượng người chơi đông đảo nhất lịch sử Roblox.",
+    "difficulty": "de"
+  },
+  {
+    "id": 34,
+    "topic": "Roblox",
+    "question": "Tựa game nhập vai gia đình và nuôi thú cưng nổi tiếng hàng đầu trên Roblox là gì?",
+    "options": [
+      "Jailbreak",
+      "Adopt Me!",
+      "Arsenal",
+      "Phantom Forces"
+    ],
+    "correct": 1,
+    "explanation": "Adopt Me! nổi tiếng toàn cầu với lối chơi sưu tầm, chăm sóc và trao đổi thú cưng.",
+    "difficulty": "de"
+  },
+  {
+    "id": 35,
+    "topic": "Roblox",
+    "question": "Tựa game nhập vai thành phố cho phép chọn nhà, lái xe và sống tự do trên Roblox tên là gì?",
+    "options": [
+      "BedWars",
+      "Piggy",
+      "Brookhaven RP",
+      "Murder Mystery 2"
+    ],
+    "correct": 2,
+    "explanation": "Brookhaven RP là game nhập vai đời sống đô thị cực kỳ phổ biến với hàng chục tỷ lượt truy cập.",
+    "difficulty": "de"
+  },
+  {
+    "id": 36,
+    "topic": "Roblox",
+    "question": "Trên Roblox, từ \"Obby\" dùng để chỉ thể loại trò chơi nào?",
+    "options": [
+      "Đua xe tốc độ",
+      "Bắn súng góc nhìn thứ nhất",
+      "Mô phỏng nông trại",
+      "Vượt chướng ngại vật (Obstacle Course)"
+    ],
+    "correct": 3,
+    "explanation": "Obby là cách gọi ngắn của Obstacle Course — các màn nhảy vượt chướng ngại vật qua từng checkpoint.",
+    "difficulty": "de"
+  },
+  {
+    "id": 37,
+    "topic": "Roblox",
+    "question": "Nền tảng Roblox được phát hành công khai lần đầu vào năm nào?",
+    "options": [
+      "2001",
+      "2006",
+      "2012",
+      "2016"
+    ],
+    "correct": 1,
+    "explanation": "Roblox chính thức ra mắt công chúng vào năm 2006 sau giai đoạn thử nghiệm beta trước đó.",
+    "difficulty": "de"
+  },
+  {
+    "id": 38,
+    "topic": "Roblox",
+    "question": "Trong Roblox, \"Avatar\" dùng để chỉ điều gì?",
+    "options": [
+      "Thanh máu nhân vật",
+      "Nhóm bạn bè",
+      "Nhân vật đại diện của người chơi",
+      "Bản đồ màn chơi"
+    ],
+    "correct": 2,
+    "explanation": "Avatar là nhân vật đại diện mà người chơi có thể tùy biến quần áo, kiểu tóc và phụ kiện.",
+    "difficulty": "de"
+  },
+  {
+    "id": 39,
+    "topic": "Roblox",
+    "question": "Tựa game kinh dị đi qua 100 cánh cửa và né quái vật rất nổi tiếng trên Roblox tên là gì?",
+    "options": [
+      "ESCAPE RUN",
+      "ROOMS 99",
+      "DARK HOUSE",
+      "DOORS"
+    ],
+    "correct": 3,
+    "explanation": "DOORS là game kinh dị giải đố nổi tiếng nơi người chơi phải vượt qua chuỗi cánh cửa trong khách sạn bí ẩn.",
+    "difficulty": "de"
+  },
+  {
+    "id": 40,
+    "topic": "Roblox",
+    "question": "Nhân vật \"Noob\" mặc định kinh điển của Roblox nổi tiếng với bộ màu sắc nào?",
+    "options": [
+      "Đầu vàng, thân xanh dương, chân xanh lá",
+      "Toàn thân màu đen",
+      "Đầu đỏ, thân trắng, chân vàng",
+      "Toàn thân màu tím"
+    ],
+    "correct": 0,
+    "explanation": "Hình tượng Noob đầu vàng, áo xanh dương, quần xanh lá là biểu tượng văn hóa gắn liền với Roblox.",
+    "difficulty": "de"
+  },
+  {
+    "id": 41,
+    "topic": "Roblox",
+    "question": "Ngôn ngữ lập trình được sử dụng để viết script trong Roblox Studio là gì?",
+    "options": [
+      "Java",
+      "Swift",
+      "Luau (biến thể của Lua)",
+      "Python"
+    ],
+    "correct": 2,
+    "explanation": "Roblox Studio dùng Luau — một ngôn ngữ phát triển từ Lua được tối ưu tốc độ và có kiểm tra kiểu dữ liệu.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 42,
+    "topic": "Roblox",
+    "question": "Hai nhà đồng sáng lập nền tảng Roblox là ai?",
+    "options": [
+      "Gabe Newell và Mike Harrington",
+      "Markus Persson và Jens Bergensten",
+      "Tim Sweeney và Mark Rein",
+      "David Baszucki và Erik Cassel"
+    ],
+    "correct": 3,
+    "explanation": "David Baszucki và Erik Cassel đã cùng nhau tạo dựng Roblox từ năm 2004 và phát hành năm 2006.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 43,
+    "topic": "Roblox",
+    "question": "Trước khi mang tên Roblox, bản thử nghiệm ban đầu năm 2004 từng có tên gọi là gì?",
+    "options": [
+      "DynaBlocks",
+      "BlockWorld",
+      "PixelLab",
+      "CubeCraft"
+    ],
+    "correct": 0,
+    "explanation": "Tên ban đầu của dự án là DynaBlocks trước khi được đổi thành Roblox để dễ nhớ hơn.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 44,
+    "topic": "Roblox",
+    "question": "Loại tiền miễn phí nhận hằng ngày từng tồn tại song song với Robux cho đến năm 2016 là gì?",
+    "options": [
+      "Gold",
+      "Tix (Tickets)",
+      "Tokens",
+      "Stars"
+    ],
+    "correct": 1,
+    "explanation": "Tix (Tickets) là đơn vị tiền miễn phí quen thuộc với người chơi Roblox đời đầu trước khi bị gỡ vào tháng 4/2016.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 45,
+    "topic": "Roblox",
+    "question": "Tên gọi \"Roblox\" được ghép từ hai từ tiếng Anh nào?",
+    "options": [
+      "Room và Box",
+      "Robot và Box",
+      "Road và Blocks",
+      "Robots và Blocks"
+    ],
+    "correct": 3,
+    "explanation": "Roblox là từ ghép giữa \"Robots\" và \"Blocks\", phản ánh thế giới lắp ghép và mô phỏng vật lý của nền tảng.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 46,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Hệ điều hành iOS trên iPhone do công ty công nghệ nào phát triển?",
+    "options": [
+      "Apple",
+      "Samsung",
+      "Microsoft",
+      "Sony"
+    ],
+    "correct": 0,
+    "explanation": "Apple phát triển độc quyền hệ điều hành iOS dành cho các dòng điện thoại iPhone.",
+    "difficulty": "de"
+  },
+  {
+    "id": 47,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Từ viết tắt \"RAM\" trên điện thoại và máy tính có nghĩa đầy đủ là gì?",
+    "options": [
+      "Rapid Action Module",
+      "Random Access Memory",
+      "Remote Access Machine",
+      "Read Always Memory"
+    ],
+    "correct": 1,
+    "explanation": "RAM (Random Access Memory) là bộ nhớ truy cập ngẫu nhiên lưu dữ liệu tạm thời cho các ứng dụng đang chạy.",
+    "difficulty": "de"
+  },
+  {
+    "id": 48,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Chuẩn cổng sạc hình bầu dục cắm được cả hai chiều phổ biến trên smartphone hiện nay là gì?",
+    "options": [
+      "VGA",
+      "Micro-USB",
+      "USB-C (USB Type-C)",
+      "Mini-USB"
+    ],
+    "correct": 2,
+    "explanation": "USB-C có thiết kế đối xứng cắm không sợ ngược, hỗ trợ sạc nhanh và truyền dữ liệu tốc độ cao.",
+    "difficulty": "de"
+  },
+  {
+    "id": 49,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Thông số \"mAh\" ghi trên viên pin điện thoại biểu thị đại lượng nào?",
+    "options": [
+      "Dung lượng pin",
+      "Tốc độ mạng 5G",
+      "Độ sáng màn hình",
+      "Độ phân giải camera"
+    ],
+    "correct": 0,
+    "explanation": "mAh (milliampere-giờ) cho biết mức năng lượng điện tích trữ trong viên pin.",
+    "difficulty": "de"
+  },
+  {
+    "id": 50,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Linh kiện nào thường được ví như \"bộ não\" xử lý các lệnh tính toán chính của thiết bị?",
+    "options": [
+      "Loa ngoài",
+      "CPU",
+      "Cảm biến vân tay",
+      "Ổ cứng lưu trữ"
+    ],
+    "correct": 1,
+    "explanation": "CPU (Central Processing Unit) là bộ xử lý trung tâm thực thi các lệnh của hệ điều hành và ứng dụng.",
+    "difficulty": "de"
+  },
+  {
+    "id": 51,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Công nghệ kết nối không dây tầm ngắn phổ biến để ghép tai nghe với điện thoại là gì?",
+    "options": [
+      "HDMI",
+      "GPS",
+      "Bluetooth",
+      "Ethernet"
+    ],
+    "correct": 2,
+    "explanation": "Bluetooth cho phép truyền âm thanh và dữ liệu không dây ở cự ly gần giữa điện thoại và phụ kiện.",
+    "difficulty": "de"
+  },
+  {
+    "id": 52,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Hệ điều hành Android trên phần lớn smartphone hiện nay do tập đoàn nào phát triển chính?",
+    "options": [
+      "Meta",
+      "Intel",
+      "Oracle",
+      "Google"
+    ],
+    "correct": 3,
+    "explanation": "Google mua lại Android năm 2005 và dẫn dắt việc phát triển hệ điều hành di động phổ biến nhất thế giới này.",
+    "difficulty": "de"
+  },
+  {
+    "id": 53,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Đơn vị \"Hz\" (Hertz) khi nói về màn hình smartphone thể hiện thông số nào?",
+    "options": [
+      "Độ dày viền máy",
+      "Tần số quét màn hình",
+      "Công suất loa",
+      "Độ bền mặt kính"
+    ],
+    "correct": 1,
+    "explanation": "Tần số quét (Hz) cho biết màn hình làm mới hình ảnh bao nhiêu lần mỗi giây — càng cao cuộn và chơi game càng mượt.",
+    "difficulty": "de"
+  },
+  {
+    "id": 54,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Theo hệ nhị phân tin học tiêu chuẩn, 1 Gigabyte (GB) bằng bao nhiêu Megabyte (MB)?",
+    "options": [
+      "100 MB",
+      "500 MB",
+      "1024 MB",
+      "2048 MB"
+    ],
+    "correct": 2,
+    "explanation": "Trong tin học nhị phân (2^10), 1 GB tương đương 1024 MB.",
+    "difficulty": "de"
+  },
+  {
+    "id": 55,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Trình duyệt web Chrome phổ biến trên cả máy tính lẫn điện thoại do hãng nào phát triển?",
+    "options": [
+      "Mozilla",
+      "Apple",
+      "Opera",
+      "Google"
+    ],
+    "correct": 3,
+    "explanation": "Google Chrome ra mắt lần đầu năm 2008 và hiện là trình duyệt web phổ biến rộng rãi nhất.",
+    "difficulty": "de"
+  },
+  {
+    "id": 56,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Dòng chip xử lý Snapdragon nổi tiếng trên điện thoại Android do hãng nào thiết kế?",
+    "options": [
+      "Qualcomm",
+      "AMD",
+      "IBM",
+      "MediaTek"
+    ],
+    "correct": 0,
+    "explanation": "Qualcomm là hãng bán dẫn của Mỹ thiết kế dòng chip di động Snapdragon phổ biến trên smartphone Android.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 57,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Ưu điểm nổi bật của màn hình OLED/AMOLED so với màn hình LCD truyền thống là gì?",
+    "options": [
+      "Tự động sạc pin bằng ánh sáng",
+      "Không cần dùng điện năng",
+      "Mỗi điểm ảnh tự phát sáng, cho màu đen sâu",
+      "Chống vỡ kính hoàn toàn"
+    ],
+    "correct": 2,
+    "explanation": "Điểm ảnh trên tấm nền OLED có thể tắt hoàn toàn khi hiển thị màu đen, tạo độ tương phản rất cao và tiết kiệm pin ở giao diện tối.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 58,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Trong chuẩn kháng bụi nước \"IP68\" trên smartphone, chữ số \"6\" đầu tiên biểu thị điều gì?",
+    "options": [
+      "Chống nước ở độ sâu 6 mét",
+      "Chịu rơi từ độ cao 6 mét",
+      "Bảo hành 6 năm",
+      "Mức chống bụi tối đa (chống bụi hoàn toàn)"
+    ],
+    "correct": 3,
+    "explanation": "Trong mã IP, chữ số thứ nhất chỉ khả năng kháng vật thể rắn/bụi (6 là mức cao nhất), chữ số thứ hai chỉ khả năng kháng nước.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 59,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Công nghệ \"NFC\" dùng để thanh toán một chạm trên điện thoại là viết tắt của cụm từ nào?",
+    "options": [
+      "Near Field Communication",
+      "New Frequency Channel",
+      "Next Fiber Control",
+      "Network Fast Connect"
+    ],
+    "correct": 0,
+    "explanation": "NFC (Near Field Communication) là giao tiếp trường gần giúp truyền dữ liệu an toàn trong phạm vi vài centimet.",
+    "difficulty": "kho"
+  },
+  {
+    "id": 60,
+    "topic": "Smartphone & Công nghệ",
+    "question": "Thành phần \"GPU\" bên trong smartphone và máy tính đảm nhận nhiệm vụ chính nào?",
+    "options": [
+      "Điều khiển cảm biến vân tay",
+      "Xử lý đồ họa và dựng hình ảnh 2D/3D",
+      "Lưu trữ ảnh và video lâu dài",
+      "Thu sóng Wi-Fi và 5G"
+    ],
+    "correct": 1,
+    "explanation": "GPU (Graphics Processing Unit) chuyên xử lý song song các tác vụ đồ họa, khung hình game và hiệu ứng hình ảnh.",
+    "difficulty": "kho"
+  }
+]

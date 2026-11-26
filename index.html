@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hỏi Đáp Công Nghệ &amp; Game — TikTok Live Quiz ABCD</title>
+  <meta name="description" content="Game live TikTok trắc nghiệm ABCD chủ đề Liên Quân, Free Fire, Roblox, Smartphone & Công nghệ — Overlay dọc 1080x1920 cho OBS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Main 1080x1920 Vertical OBS Live Stage -->
+    <main id="live-stage" class="live-stage" aria-label="Khung Live Trắc Nghiệm ABCD 1080x1920">
+      <!-- Confetti Canvas Overlay -->
+      <canvas id="confetti-canvas" width="1080" height="1920" aria-hidden="true"></canvas>
+
+      <!-- Floating Toast Notifications -->
+      <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+      <!-- Pause Indicator Badge -->
+      <div id="pause-banner" class="pause-banner hidden" role="status">
+        <span class="pause-icon">⏸</span>
+        <span>ĐANG TẠM DỪNG — Nhấn Space để tiếp tục</span>
+      </div>
+
+      <!-- 1. HEADER -->
+      <header class="stage-header">
+        <div class="brand-block">
+          <div class="brand-badge" aria-hidden="true">⚡</div>
+          <div class="brand-text">
+            <h1 class="game-title">HỎI ĐÁP CÔNG NGHỆ &amp; GAME</h1>
+            <p class="game-subtitle">Bình luận <strong>A / B / C / D</strong> để trả lời • Đúng <strong>+100 điểm</strong></p>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span id="mode-pill" class="meta-pill pill-demo">DEMO</span>
+          <span id="topic-pill" class="meta-pill pill-topic">Liên Quân</span>
+          <span id="difficulty-pill" class="meta-pill pill-easy">DỄ</span>
+          <span id="question-counter" class="meta-pill pill-counter">Câu 1/60</span>
+        </div>
+      </header>
+
+      <!-- 2. SINGLE COMMENT & GIFT BANNER (TOP OF PAGE — IMMEDIATELY VISIBLE) -->
+      <section id="comment-banner" class="comment-banner" aria-label="Banner Top tặng quà và Bình luận mới nhất">
+        <!-- Top Row: Top 3 Gifters -->
+        <div class="top-gifters-row">
+          <div class="top-gifters-label">🎁 Top tặng quà</div>
+          <div id="top-gifters-list" class="top-gifters-list">
+            <span class="gifter-empty">Chưa có quà tặng — gửi 🎁 để lên bảng vàng!</span>
+          </div>
+        </div>
+
+        <!-- Bottom Area: Latest Comments (max 10 lines, newest on top) -->
+        <div class="comments-box">
+          <div class="comments-header">
+            <span class="comments-title">💬 BÌNH LUẬN MỚI NHẤT</span>
+            <span id="vote-summary-mini" class="comments-meta">0 lượt vote</span>
+          </div>
+          <ul id="comment-feed" class="comment-feed" aria-live="polite"></ul>
+        </div>
+      </section>
+
+      <!-- 3. QUESTION, TIMER & 4 OPTIONS CARD -->
+      <section id="quiz-card" class="quiz-card" aria-label="Câu hỏi và 4 đáp án A B C D">
+        <div class="timer-row">
+          <div class="timer-track" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="20">
+            <div id="timer-fill" class="timer-fill" style="width: 100%"></div>
+          </div>
+          <div class="timer-badges">
+            <span id="topic-streak-badge" class="topic-streak-badge hidden"></span>
+            <span id="effect-badge" class="effect-badge hidden"></span>
+            <span id="timer-value" class="timer-value">20s</span>
+          </div>
+        </div>
+
+        <div class="question-box">
+          <p id="question-text" class="question-text">Nhấn "▶ Bắt đầu" để mở câu hỏi đầu tiên!</p>
+        </div>
+
+        <div id="options-grid" class="options-grid" role="group" aria-label="Các đáp án A B C D">
+          <button type="button" class="option-btn option-a" data-index="0" id="opt-btn-0">
+            <span class="option-fill" id="opt-fill-0"></span>
+            <span class="option-badge badge-a">A</span>
+            <span class="option-label" id="opt-text-0">Đáp án A</span>
+            <span class="option-stats" id="opt-stats-0">0</span>
+          </button>
+          <button type="button" class="option-btn option-b" data-index="1" id="opt-btn-1">
+            <span class="option-fill" id="opt-fill-1"></span>
+            <span class="option-badge badge-b">B</span>
+            <span class="option-label" id="opt-text-1">Đáp án B</span>
+            <span class="option-stats" id="opt-stats-1">0</span>
+          </button>
+          <button type="button" class="option-btn option-c" data-index="2" id="opt-btn-2">
+            <span class="option-fill" id="opt-fill-2"></span>
+            <span class="option-badge badge-c">C</span>
+            <span class="option-label" id="opt-text-2">Đáp án C</span>
+            <span class="option-stats" id="opt-stats-2">0</span>
+          </button>
+          <button type="button" class="option-btn option-d" data-index="3" id="opt-btn-3">
+            <span class="option-fill" id="opt-fill-3"></span>
+            <span class="option-badge badge-d">D</span>
+            <span class="option-label" id="opt-text-3">Đáp án D</span>
+            <span class="option-stats" id="opt-stats-3">0</span>
+          </button>
+        </div>
+
+        <div id="explanation-box" class="explanation-box">
+          <div class="explanation-header">
+            <span id="explanation-status" class="explanation-status">💬 Comment A, B, C hoặc D — Mỗi người 1 phiếu mỗi câu</span>
+            <span id="next-countdown" class="next-countdown hidden">Câu tiếp: 8s</span>
+          </div>
+          <p id="explanation-text" class="explanation-text">Hết 20 giây hệ thống tự chốt đáp án và cộng +100 điểm cho tất cả người trả lời đúng.</p>
+        </div>
+      </section>
+
+      <!-- 4. LEADERBOARD (TOP 3 + TOP 5 RANKS 4-8) -->
+      <section id="leaderboard-section" class="leaderboard-section" aria-label="Bảng xếp hạng người chơi">
+        <div class="section-heading-row">
+          <h2 class="section-title">🏆 BẢNG XẾP HẠNG</h2>
+          <span class="section-hint">Mỗi câu đúng +100đ</span>
+        </div>
+
+        <!-- Top 3 Podium -->
+        <div id="top3-grid" class="top3-grid">
+          <div class="podium-card rank-1" id="top-slot-0">
+            <span class="podium-medal">🥇</span>
+            <span class="podium-name">—</span>
+            <span class="podium-score">0đ</span>
+          </div>
+          <div class="podium-card rank-2" id="top-slot-1">
+            <span class="podium-medal">🥈</span>
+            <span class="podium-name">—</span>
+            <span class="podium-score">0đ</span>
+          </div>
+          <div class="podium-card rank-3" id="top-slot-2">
+            <span class="podium-medal">🥉</span>
+            <span class="podium-name">—</span>
+            <span class="podium-score">0đ</span>
+          </div>
+        </div>
+
+        <!-- Ranks 4 to 8 (up to 5 players, disjoint from Top 3) -->
+        <div class="rank4to8-wrapper">
+          <div class="rank4to8-label">Top 4 – 8</div>
+          <ul id="top4to8-list" class="top4to8-list">
+            <li class="rank4to8-empty">Chưa có thêm người chơi ở hạng 4–8</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5. GIFT SUGGESTION BOX (BOTTOM OF PAGE — ONLY PLACE WITH GIFT RULES) -->
+      <footer id="gift-hints" class="gift-hints" aria-label="Gợi ý tặng quà">
+        <div class="gift-hints-top">
+          <span class="gift-hints-title">🎁 Gợi ý tặng quà</span>
+          <span class="gift-hints-sub">Tặng quà chủ đề (10💎) → 5 câu liên tiếp đúng chủ đề đó!</span>
+        </div>
+        <div id="topic-gifts-grid" class="topic-gifts-grid">
+          <div class="topic-gift-card" data-topic="Liên Quân">
+            <img class="topic-gift-icon" src="assets/gifts/ve-hanh-trinh.webp" alt="Vé hành trình" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+            <span class="topic-gift-emoji" style="display:none">🎫</span>
+            <div class="topic-gift-info">
+              <div class="topic-gift-name">Vé hành trình <span class="topic-gift-cost">10💎</span></div>
+              <div class="topic-gift-topic">⚔️ Liên Quân</div>
+            </div>
+          </div>
+          <div class="topic-gift-card" data-topic="Free Fire">
+            <img class="topic-gift-icon" src="assets/gifts/nhin-la-me.webp" alt="Nhìn là mê" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+            <span class="topic-gift-emoji" style="display:none">😍</span>
+            <div class="topic-gift-info">
+              <div class="topic-gift-name">Nhìn là mê <span class="topic-gift-cost">10💎</span></div>
+              <div class="topic-gift-topic">🔥 Free Fire</div>
+            </div>
+          </div>
+          <div class="topic-gift-card" data-topic="Roblox">
+            <img class="topic-gift-icon" src="assets/gifts/rosa.webp" alt="Rosa" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+            <span class="topic-gift-emoji" style="display:none">🌹</span>
+            <div class="topic-gift-info">
+              <div class="topic-gift-name">Rosa <span class="topic-gift-cost">10💎</span></div>
+              <div class="topic-gift-topic">🧱 Roblox</div>
+            </div>
+          </div>
+          <div class="topic-gift-card" data-topic="Smartphone & Công nghệ">
+            <img class="topic-gift-icon" src="assets/gifts/vong-co-tinh-ban.webp" alt="Vòng cổ tình bạn" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+            <span class="topic-gift-emoji" style="display:none">📿</span>
+            <div class="topic-gift-info">
+              <div class="topic-gift-name">Vòng cổ tình bạn <span class="topic-gift-cost">10💎</span></div>
+              <div class="topic-gift-topic">📱 Công nghệ</div>
+            </div>
+          </div>
+        </div>
+        <div class="gift-rules-grid">
+          <div class="gift-rule tier-1">
+            <span class="gift-tier-cost">1–4💎</span>
+            <span class="gift-tier-desc">Hiện bảng tin (1💎: <em>Ủng hộ chủ thớt</em>)</span>
+          </div>
+          <div class="gift-rule tier-2">
+            <span class="gift-tier-cost">5–9💎</span>
+            <span class="gift-tier-desc"><strong>50:50</strong> — Loại 2 đáp án sai</span>
+          </div>
+          <div class="gift-rule tier-3">
+            <span class="gift-tier-cost">10💎+ khác</span>
+            <span class="gift-tier-desc"><strong>Câu sau khó hơn</strong></span>
+          </div>
+        </div>
+      </footer>
+
+      <!-- START OVERLAY (Visible on initial open, including ?clean=1 for autoplay unlock) -->
+      <div id="start-overlay" class="stage-overlay start-overlay" role="dialog" aria-modal="true" aria-label="Màn hình bắt đầu">
+        <div class="overlay-card start-card">
+          <div class="start-emblem">🎮⚡</div>
+          <h2 class="overlay-heading">HỎI ĐÁP CÔNG NGHỆ &amp; GAME</h2>
+          <p class="overlay-desc">60 câu hỏi trắc nghiệm ABCD • Liên Quân • Free Fire • Roblox • Smartphone &amp; Công nghệ</p>
+          <ul class="start-bullets">
+            <li>⏱️ 20 giây mỗi câu — bình luận <strong>A / B / C / D</strong> để vote</li>
+            <li>🏆 Vote đúng nhận ngay <strong>+100 điểm</strong></li>
+            <li>🔊 Hỗ trợ giọng đọc tiếng Việt &amp; nhạc nền gaming</li>
+          </ul>
+          <button type="button" id="btn-start" class="btn-start-primary">▶ Bắt đầu</button>
+        </div>
+      </div>
+
+      <!-- END SCREEN (Shown after all 60 questions finish) -->
+      <div id="end-screen" class="stage-overlay end-screen hidden" role="dialog" aria-modal="true" aria-label="Màn hình kết thúc">
+        <div class="overlay-card end-card">
+          <div class="end-crown">🏆🎉</div>
+          <h2 class="overlay-heading">HOÀN THÀNH 60 CÂU HỎI!</h2>
+          <p class="overlay-desc">Cảm ơn các bạn đã tham gia buổi Live Hỏi Đáp Công Nghệ &amp; Game!</p>
+
+          <div class="end-columns">
+            <div class="end-col">
+              <h3 class="end-col-title">🏅 Top 3 Người Chơi</h3>
+              <ol id="end-top-players" class="end-list"></ol>
+            </div>
+            <div class="end-col">
+              <h3 class="end-col-title">🎁 Top 3 Tặng Quà</h3>
+              <ol id="end-top-gifters" class="end-list"></ol>
+            </div>
+          </div>
+
+          <button type="button" id="btn-play-again" class="btn-start-primary">🔄 Chơi lại từ đầu</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- HOST CONTROLS PANEL (Below live stage — hidden when ?clean=1) -->
+    <aside id="host-controls" class="host-controls" aria-label="Bảng điều khiển Host">
+      <div class="host-row">
+        <div class="host-group">
+          <button type="button" id="btn-pause" class="ctrl-btn ctrl-warn">⏸ Dừng (Space)</button>
+          <button type="button" id="btn-next" class="ctrl-btn ctrl-primary">⏭ Câu tiếp</button>
+          <button type="button" id="btn-reset-scores" class="ctrl-btn ctrl-danger">↺ Reset điểm</button>
+        </div>
+
+        <div class="host-group mode-group">
+          <span class="ctrl-label">Chế độ:</span>
+          <button type="button" id="btn-mode-demo" class="ctrl-btn ctrl-tab active">Demo</button>
+          <button type="button" id="btn-mode-live" class="ctrl-btn ctrl-tab">Live</button>
+        </div>
+
+        <div class="host-group live-connect-group">
+          <input type="text" id="tiktok-username" class="ctrl-input" placeholder="@tiktok_username" aria-label="TikTok username">
+          <button type="button" id="btn-connect-live" class="ctrl-btn ctrl-accent">🔌 Kết nối Live</button>
+          <span id="live-status-text" class="live-status-text">Chưa kết nối</span>
+        </div>
+      </div>
+
+      <div class="host-row">
+        <div class="host-group audio-group">
+          <label class="ctrl-check">
+            <input type="checkbox" id="chk-tts" checked>
+            <span>🔊 Đọc câu hỏi</span>
+          </label>
+          <button type="button" id="btn-replay-tts" class="ctrl-btn">🔁 Đọc lại (S)</button>
+
+          <label class="ctrl-check">
+            <input type="checkbox" id="chk-music" checked>
+            <span>🎵 Nhạc nền</span>
+          </label>
+          <label class="volume-wrap" title="Âm lượng nhạc nền">
+            <span>Âm lượng</span>
+            <input type="range" id="music-volume" min="0" max="100" value="35">
+          </label>
+        </div>
+
+        <div class="host-group">
+          <span id="host-phase-badge" class="host-phase-badge">Chưa bắt đầu</span>
+        </div>
+      </div>
+
+      <div class="host-row">
+        <form id="test-comment-form" class="host-group test-group">
+          <span class="ctrl-label">Thử bình luận:</span>
+          <input type="text" id="test-comment-user" class="ctrl-input input-sm" value="host_test" placeholder="Tên người xem" aria-label="Tên người bình luận">
+          <input type="text" id="test-comment-text" class="ctrl-input input-md" placeholder="VD: A hoặc đáp án B" aria-label="Nội dung bình luận">
+          <button type="submit" id="btn-test-comment" class="ctrl-btn ctrl-primary">Gửi</button>
+          <span id="test-comment-status" class="ctrl-feedback" aria-live="polite"></span>
+        </form>
+
+        <div class="host-group test-group">
+          <span class="ctrl-label">Thử quà:</span>
+          <input type="text" id="test-gift-user" class="ctrl-input input-sm" value="vip_fan" placeholder="Tên người tặng" aria-label="Tên người tặng quà">
+          <button type="button" id="btn-gift-1" class="ctrl-btn ctrl-gift-1">🎁 1💎 GG</button>
+          <button type="button" id="btn-gift-5" class="ctrl-btn ctrl-gift-5">🎁 5💎 OK (50:50)</button>
+          <button type="button" id="btn-gift-10" class="ctrl-btn ctrl-gift-10">🎁 10💎 Kẹo mút (Khó)</button>
+        </div>
+      </div>
+
+      <div class="host-row">
+        <div class="host-group test-group">
+          <span class="ctrl-label">Thử quà chủ đề (10💎 → 5 câu):</span>
+          <button type="button" id="btn-gift-topic-lq" class="ctrl-btn ctrl-gift-topic">🎫 Vé hành trình → Liên Quân</button>
+          <button type="button" id="btn-gift-topic-ff" class="ctrl-btn ctrl-gift-topic">😍 Nhìn là mê → Free Fire</button>
+          <button type="button" id="btn-gift-topic-rb" class="ctrl-btn ctrl-gift-topic">🌹 Rosa → Roblox</button>
+          <button type="button" id="btn-gift-topic-tech" class="ctrl-btn ctrl-gift-topic">📿 Vòng cổ tình bạn → Công nghệ</button>
+          <span id="test-gift-status" class="ctrl-feedback" aria-live="polite"></span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Ably pubsub-device 3.x: tài khoản MAU pricing từ chối SDK cổ điển
+       `ably` v2 (lỗi 40168). Bundle expose global `AblyPubSub` với API
+       `AblyPubSub.createClient({ key, clientId })`. -->
+  <script src="https://cdn.jsdelivr.net/npm/@ably/pubsub-device@3.2.0/dist/cdn/ably.min.js"></script>
+  <script src="ably-config.js"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
